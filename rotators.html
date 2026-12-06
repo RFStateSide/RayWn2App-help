@@ -4,10 +4,12 @@
 <h2 id="add-rotor">Add a rotor to a layout</h2>
 <ol>
 <li>Connect the WN-2 over USB. The rotor option reserves <b>AUX 1</b> for Rotor 1 and <b>AUX 2</b> for Rotor 2. Use other inputs for general-purpose sensing when this option is installed.</li>
-<li>Open <b>Tools → Rotor Calibration…</b>, select the local WN-2, and choose the rotor you want to display. The dialog shows live AUX counts and its saved reference.</li>
+<li>Open <b>Tools → Rotor Calibration…</b>, select the local WN-2, and choose the rotor you want to display. Each rotor keeps its own saved reference. For a standard Yaesu DXA, choose <b>Use Yaesu DXA factory heading</b> and select <b>Save</b>. To align the display at one point, let the rotor settle, enter the physical controller’s current dial heading, select <b>Match dial heading</b>, then <b>Save</b>. This adjusts the compass and map headings while keeping the same travel restrictions.</li>
 <li>In <b>Edit Layout</b>, choose <b>Layout → Add instrument…</b>, select <b>Rotor</b> as the measurement and bind it to the same WN-2. In the <b>Rotor</b> property, choose <b>Rotor 1</b> or <b>Rotor 2</b>. Existing instruments default to Rotor 1. Add a second instrument to display both headings side by side.</li>
 </ol>
-<h2 id="capture-reference">Capture a reference</h2>
+<h2 id="capture-reference">Quick Calibration</h2>
+<p>Capture and save the physical travel limits to enable Run and GoTo. In <b>Quick Calibration</b>, turn the rotor fully counterclockwise with the physical controller, let it settle, and select <b>Capture CCW Stop</b>. Turn it fully clockwise, let it settle, and select <b>Capture CW Stop</b>. Compare the preview with the dial, then select <b>Save</b>. Quick Calibration assumes the standard Yaesu DXA 180° CCW stop and 450° of travel. Use <b>Advanced</b> for a different dial orientation, nonstandard travel, or a heading that needs correction.</p>
+<h2>Advanced Calibration</h2>
 <p>Select <b>Rotor 1</b> for AUX 1 or <b>Rotor 2</b> for AUX 2. Use the dial readings and travel limits from your own controller. Start at the counterclockwise stop and make one clockwise pass, letting the rotor settle before each capture.</p>
 <ol>
 <li>At the counterclockwise stop, choose <b>CCW limit</b>, enter the physical dial reading and select <b>Capture</b>.</li>
@@ -45,7 +47,9 @@
 <p>The overlay works offline and can be shown together with the gray line. Boundary positions are approximate, including the nautical zones shown at sea. See <a href="credits.html#rotor-map">Credits</a> for the dataset and how to export it.</p>
 <p>Station testing verified the gray line display, the offline time-zone overlay and both local time readouts, and normal rotor movement and stops.</p>
 <h2 id="rotator-control-availability">Manual rotor control</h2>
-<p>For a local WN-2 with the rotor option and firmware 1.51, select the device in the main toolbar and open <b>Tools → Rotor Manual Control…</b>. Choose the rotor and save its custom reference in <b>Tools → Rotor Calibration…</b>. The same controls work with a connected emulator and a saved reference.</p>
+<p>For a local WN-2 with the rotor option and firmware 1.51, select the device in the main toolbar and open <b>Tools → Rotor Manual Control…</b>. Choose the rotor and save a reference in <b>Tools → Rotor Calibration…</b>. The same controls work with a connected emulator and a saved reference.</p>
+<p>A saved Yaesu DXA factory reference enables hold-to-jog within a limited band of live feedback. At the edge, jog back toward the middle. If both directions are unavailable, use the physical controller to return to the band or capture both stops. The factory band is based on nominal feedback, so watch the physical controller while jogging. A saved travel calibration is required for Run and GoTo.</p>
+<p>Station testing with a WN-2 and Yaesu G-2800DXA confirmed the first-use jog limits, the two-stop Quick Calibration workflow, and restoration of the saved firmware version and rotor calibration after restarting with the same settings profile.</p>
 <p>Hold <b>CW</b> or <b>CCW</b> to jog. Release or leave the window to stop that move. A hold ends after three seconds and requires a fresh press to continue. Only one rotor can move at a time on each WN-2. <b>Stop All Rotors</b> sends a neutral rotor command to that WN-2, regardless of which rotor is selected. <b>Stop sent</b> means the app wrote the command. The WN-2 supplies no motor-stop confirmation.</p>
 <p>Hover over the direction buttons for jog and Run shortcuts, or hover over the status line to see the selected device.</p>
 <p><b>USB loss during motion:</b> The rotor may continue moving after the WN-2 loses USB. An unplugged cable cannot carry a Stop command. If the app reports <b>Stop unconfirmed</b> during motion, use the physical controller's power switch. Keep it within reach when jogging. Reconnection sends a neutral direction and does not resume movement.</p>

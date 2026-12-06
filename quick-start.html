@@ -13,7 +13,9 @@
 <li>Review the meter, channels and startup reconnect choice. With RF idle, select <b>Save and Connect</b>. RayWn2App saves a new <b>One Radio</b> layout and connects using the selected USB entry. Check the status bar for live readings before transmitting.</li>
 </ol>
 <p>If a connected coupler is uncertain, use <b>Save for Later</b> and reopen Station Setup after confirming the model. An unused input keeps its existing settings. The wizard also offers the <a href="emulator.html#one-radio-demo">one-radio Demo</a> for practice without hardware.</p>
-<p>On restart, RayWn2App restores the last layout and the saved coupler settings. If <b>Connect hardware automatically at startup</b> was checked and the meter went Live, RayWn2App tries to reconnect to that serial number using the same USB transport. A live WN-2 with firmware 1.51 may also show a separate <a href="rotators.html">Rotor Setup</a> prompt.</p>
+<p>When a WN-2 with firmware 1.51 goes Live and has no saved rotor setup, the wizard offers three choices. <b>Set Up Rotor</b> opens <a href="rotators.html#capture-reference">Quick Calibration</a>. <b>No Rotor</b> remembers your choice and opens Rotor Map in Manual heading by default. <b>Later</b> finishes without changing rotor settings, so setup can be offered again on a later startup.</p>
+<p>Station testing on Computer7 with a real WN-2 verified all three choices. It also confirmed that hold-to-jog works after returning to the jog range and matching the current dial heading.</p>
+<p>On restart, RayWn2App restores the last layout and the saved coupler settings. If <b>Connect hardware automatically at startup</b> was checked and the meter went Live, RayWn2App tries to reconnect to that serial number using the same USB transport.</p>
 <h2 id="connect-in-raywn2app">Connect manually</h2>
 <ol>
 <li>Start RayWn2App. One uniquely identified WN-2 can connect automatically. If it already shows Live, skip the next two steps. Otherwise press <b>Discover</b> on the toolbar below the menus.</li>

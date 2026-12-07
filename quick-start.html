@@ -8,7 +8,7 @@
 <p>A Station Host service can use the meter even when no application window is open. Only one application or service can own the same USB meter at a time. If you intentionally use an unattended host, leave it running and connect as a Remote Client. Otherwise, follow <a href="unattended-station.html#release-usb-for-desktop">check and stop the service</a> before direct USB use. Do not open D2XX and VCP for the same meter together.</p>
 <h2 id="one-radio-setup">Set up one radio</h2>
 <ol>
-<li>Choose <b>Set up one radio on a WN-2</b> on the first-run welcome screen or open <b>Tools → Station Setup…</b>. Verify the meter serial number, and use <b>Discover</b> if it is missing. Windows prefers D2XX when both USB entries identify the same meter.</li>
+<li>Choose <b>Set up one radio on a WN-2</b> on the first-run welcome screen or open <b>Station Setup → Set up one radio…</b>. Verify the meter serial number, and use <b>Discover</b> if it is missing. Windows prefers D2XX when both USB entries identify the same meter.</li>
 <li>Enter the <b>FmWr Rev</b> shown on the meter at power-up if known. Select the channel that measures your radio output and the model printed on each connected coupler. The dashboard shows only the primary channel. You can set its display full scale here.</li>
 <li>Review the meter, channels and startup reconnect choice. With RF idle, select <b>Save and Connect</b>. RayWn2App saves a new <b>One Radio</b> layout and connects using the selected USB entry. Check the status bar for live readings before transmitting.</li>
 </ol>
@@ -18,7 +18,7 @@
 <p>On restart, RayWn2App restores the last layout and the saved coupler settings. If <b>Connect hardware automatically at startup</b> was checked and the meter went Live, RayWn2App tries to reconnect to that serial number using the same USB transport.</p>
 <h2 id="two-radio-setup">Set up two radios</h2>
 <ol>
-<li>Choose <b>Set up two radios on one WN-2</b> on the first-run welcome screen or in <b>Tools → Station Setup…</b>. Select the shared WN-2 and verify its firmware.</li>
+<li>Choose <b>Set up two radios on one WN-2</b> on the first-run welcome screen or in <b>Station Setup → Set up two radios on one WN-2…</b>. Select the shared WN-2 and verify its firmware.</li>
 <li>Choose a different WN-2 channel for each radio and select the coupler model printed on it. Choose <b>Not sure</b> if you still need to check a model. You can name each radio and set its meter full scale independently. Clear <b>Use coupler range</b> to type a custom value in watts. Other channels keep their existing settings.</li>
 <li>Review both radio assignments and ranges. With RF idle, select <b>Save and Connect</b>. Choose <b>Save for Later</b> if a coupler model still needs confirmation.</li>
 </ol>

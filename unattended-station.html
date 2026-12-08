@@ -38,7 +38,7 @@ $stationConfig = Join-Path $env:ProgramData "$folder\station.json"
 &amp; $hostExe --config $stationConfig --status
 &amp; $hostExe --config $stationConfig --invite WN2_SERIAL
 &amp; $hostExe --config $stationConfig --revoke-all</pre>
-<p>The code expires after two minutes. Keep pairing codes and API tokens private. For an optional enabled HTTPS API, use <b>--api-token WN2_SERIAL</b> and <b>--api-revoke-all</b>. For a custom service name, use <b>-ServiceName NAME</b> with the script and <b>--service-name NAME</b> with the executable.</p>
+<p>The unused code expires after 24 hours. Keep pairing codes and API tokens private. For an optional enabled HTTPS API, use <b>--api-token WN2_SERIAL</b> and <b>--api-revoke-all</b>. For a custom service name, use <b>-ServiceName NAME</b> with the script and <b>--service-name NAME</b> with the executable.</p>
 <p>Recorded CSV segments are in the service's private <b>state\history</b> folder under ProgramData. Browse/export them from the Remote Client. The private <b>state\station-host.log</b> and Windows Services help diagnose startup and connection failures. A Running service may be waiting for a meter: check status as well. Remove stops and unregisters the service while preserving its settings, TLS identity and history:</p>
 <pre>.\station-service.ps1 -Action Remove</pre>
 <p>Windows service setup is independent of the desktop Station Host. This service provides WSS, optional HTTPS and recorded history. It does not run desktop email or audio. Optional service MQTT publishing has its own configuration; see <a href="#service-mqtt">unattended MQTT</a>.</p>
@@ -75,7 +75,7 @@ sudo systemctl stop raywn2-station@pi</pre>
 <pre>sudo systemctl enable raywn2-station@pi
 sudo systemctl disable --now raywn2-station@pi</pre>
 <h2 id="pair-a-remote-client">Pair and monitor</h2>
-<p>Run the station commands as the service account. Use your WN-2’s exact serial in place of <b>WN2_SERIAL</b>. The status command shows the listener, certificate fingerprint, and device state. An invitation expires in two minutes and can be used once.</p>
+<p>Run the station commands as the service account. Use your WN-2’s exact serial in place of <b>WN2_SERIAL</b>. The status command shows the listener, certificate fingerprint, and device state. An invitation is valid for one use within 24 hours.</p>
 <pre>RayWn2StationHost --config /etc/raywn2/pi.json --status
 RayWn2StationHost --config /etc/raywn2/pi.json --invite WN2_SERIAL</pre>
 <p>On the client, open <b>Tools → Remote Station → Remote Client</b>. Enter the Pi’s WSS address and port, the verified SHA-256 fingerprint, and the invitation code. In <b>Instrument Properties</b>, choose the remote identity ending in your WN-2 serial and confirm the RF channel. A running client can reconnect after a Pi reboot using its existing pairing. A restarted client can reuse a saved profile when Remember pairing was selected and the host retains its grant; otherwise create a fresh invitation.</p>

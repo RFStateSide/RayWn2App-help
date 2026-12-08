@@ -126,9 +126,9 @@
     "remote-api-reference.html": "e3e48945beca382d85075bfe39718e07ba533657964a5a27e08fb2daed6739a6",
     "remote-api.html": "06cd19f3706165dcc03a16d4b05d8328289ce72e27b45f043d167c25c9b706cc",
     "remote-certificates.html": "5b6bea0163ddc32a4635898d86f26fdcfb8cda25496c773c986c2be98063818c",
-    "remote-client.html": "ce681ea440d42b0a20c02ce17e225199e973d21f318c1a80076f5b5699e56934",
+    "remote-client.html": "0cd97a00940642d18bbee3b08df64196e46caaa679bec328bd5b458d254b8094",
     "remote-history.html": "252244c6a8791489fe592a4ef4330f6e80b3304e5fb8d740c9b7194c2ba7eb9a",
-    "remote-host.html": "7191acf6ea48a1201e5d250473d4a40f90eaa176bd9b6fb1016d36178d246b14",
+    "remote-host.html": "ef8889bdbda4aa33096e7430e19f3ad58f7bd0bf257aabc890c9b678f301f7c8",
     "rf-history.html": "df83dea23fa91d6d449418f99a8c426f5c9c2cc2aa6ed7d84c235e7d8731c17f",
     "rf-measurements.html": "88caff17a707739a39750bcd387a1f152fc42e9141dc2f8fdf5330b19a9d4756",
     "rig-sweep.html": "51c31c9bebce80fa99deee7eede23a2675bf131ba80cff6e79a96b1267f84300",
@@ -143,7 +143,7 @@
     "temperature.html": "7b3ee2eda032e8fc54da2fcad7db5e14fc40d319637c2029c3133a1480f94e4f",
     "thetis.html": "f97d7aeb2b742cee7cafb4a070cc82ababada5d61330ff20b7b0d3f11a586ca5",
     "tones.html": "0749ae41273f7b19a09e9273e3e7a6e412f7c4c4eef8a76dc708d4cc981f1e9b",
-    "unattended-station.html": "5d774eac29d3007d57e43ff37baf367405965e66900b1d28e3d3de2d2d2d2d1b"
+    "unattended-station.html": "753e9ff9d74c12da44415d72caf5aa09e9328e333e1bac6573c6175f57611573"
   },
   "files": {
     ".nojekyll": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
@@ -277,16 +277,16 @@
     "remote-api-reference.html": "77535f2fd4e51fb17e804bcf85b535c15ceb3f9a4a4e9254105ef07e36a10387",
     "remote-api.html": "dfc49547dbbaaaad703cabbf71ae2a8e92c13c4efe9c26c899597d2aedd7faf0",
     "remote-certificates.html": "a872894db7bb0051b41b74d4acdb39f4558f2b495db3f45e77c1ae3c0ebca1a7",
-    "remote-client.html": "9c782c55d45af8b1e5e1df535f4c2b61a6b2a261bc8f547cb9a206157825ae43",
+    "remote-client.html": "99db5e4f1f82fd9a0b9d1e65bdb91d236bfb9b01dc400d496b5ba2f878e9b37f",
     "remote-history.html": "be257c7e8c2ea693720b8d7cc9d76ebd7fc73564f274e16c73c44abf81b477c4",
-    "remote-host.html": "568d8e6a1f6dbf970b51323e6d7e60c6c74f4e2e6fabc91b884418f83632d09e",
+    "remote-host.html": "5db3064d631e108512acfb54b4895bc372279e7419f576b5692a909d99beedb0",
     "rf-history.html": "ab203db258cdef47cb3119f0e642da250b157701e88a8f91cd37aa05985307cb",
     "rf-measurements.html": "beaacffbb4af760219bb3b4302e530aef1f984fa3667ca0f1d3702625572d437",
     "rig-sweep.html": "0e5b6eb8a6c4fafbad8ceb184be9b6cf8fa6c223a021eff9893c3a76d056dae7",
     "rotators.html": "3e80090aa270db828130f4bded9d7a9fae94b28eea1ebae1d44503c31b638a99",
     "scope-units.html": "21d34f8bd992c2f2df5504545ee6ce31e20cb8ae4c38a96fcaeaff573af0dfda",
     "scope.html": "3a600979b6c7fb91a3740ec5a0534592a4df3d6712fc43999efd52571d3cae65",
-    "search-data.js": "dee1433a656d66651e924a3939ca6db7466e32ade428ac5a648e948ac1dead32",
+    "search-data.js": "dccde4898ca4e6c19ee8ba63204b2ee178c73c93fff46cca73e69d43a5fcf670",
     "site.css": "5f1ecc50f9699e7eeaf768187f93af9737558a02355b07baac4a8962298be080",
     "site.js": "fa3a5d2fad47b434652bee4cf85a8f5bab235628d0d4974199275ff2e2489d50",
     "smart-reset.html": "600dbdcdf98ce8db063e3ccaf76df72a7b707a756776c4a3ef714a49307c9676",
@@ -297,6 +297,6 @@
     "temperature.html": "50c6f36bece5469f4160dec7d1123db71841cc571ba9c75a446e175b0c44071c",
     "thetis.html": "01173a5834a80e82928d25fc5d72b210f061cdf81741ade3d6a1ec1d9dddb731",
     "tones.html": "cc8c27a58ebc22ab8e338b7b5cb5f57674a83d0f58d6beea9bd6d08de352643c",
-    "unattended-station.html": "e4b10b7661ff0b19bba12706342583f5ceb68e5da7c82993798274fed8f2c271"
+    "unattended-station.html": "56c797ff358d41e45a7fd9189ef4c23417b33b4b78d99f141769ac5a54e32020"
   }
 }

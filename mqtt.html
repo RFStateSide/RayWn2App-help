@@ -3,6 +3,8 @@
 <p><b>On this page</b></p><ul><li><a href="#what-mqtt-provides">What MQTT provides</a></li><li><a href="#set-up-publishing">Set up publishing</a></li><li><a href="#automatic-startup">Automatic startup</a></li><li><a href="#reading-status-remotely">Reading status remotely</a></li></ul><h2 id="what-mqtt-provides">What MQTT provides</h2>
 <p>MQTT lets RayWn2App send readings to a station server, dashboard or automation system. A broker is the server that receives and distributes those messages. You do not need MQTT for local WN-2 operation. RayWn2App publishes measurements and status. It does not accept incoming MQTT commands to operate the transmitter, protection relay or outputs.</p>
 <h2 id="set-up-publishing">Set up publishing</h2>
+<p>For an existing broker, open <b>Station Setup → Set up MQTT / Node-RED…</b>. Enter the hostname and port. TLS uses system trust unless you supply the broker's private CA certificate. Use the hostname listed on the certificate. <b>Test connection</b> checks broker login without publishing readings or changing saved settings.</p>
+<p>On the review page, confirm the topic and publisher ID. <b>Export Node-RED setup…</b> writes a matching native flow and, when needed, a public CA file. <b>Save and Start</b> applies the settings and starts publishing. See the <a href="node-red.html#guided-export">Node-RED import steps</a>.</p>
 <ol>
 <li>Connect the WN-2 you intend to monitor.</li>
 <li>Open <b>Tools → MQTT Telemetry</b>.</li>

@@ -768,6 +768,21 @@
               "null"
             ],
             "description": "Configured value in unit, or null when invalid/stale. Zero is a value."
+          },
+          "temperature": {
+            "type": "object",
+            "description": "Calibrated temperature on an analog input with a configured LM34/LM35 sensor.",
+            "required": ["value", "unit"],
+            "properties": {
+              "value": {
+                "type": ["number", "null"],
+                "description": "Temperature is null when invalid or stale."
+              },
+              "unit": {
+                "type": "string",
+                "enum": ["°C", "°F"]
+              }
+            }
           }
         },
         "additionalProperties": true

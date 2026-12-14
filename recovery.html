@@ -9,6 +9,10 @@
 <p>Startup uses normal Connect initialization: digital outputs OFF, the established hardware LCD preference and previously applied protection settings. It does not replay ON states, protection resets or capture requests, and does not retry pending coupler-type changes. Startup is complete when fresh readings arrive. Enable the separate <b>Automatically recover this WN-2 connection</b> option if you also want recovery from interruptions later in the session.</p>
 <p>A Station Host service may already own the USB meter. Startup does not stop the service, take over its connection or change drivers. Leave the service running and use Remote Client, or stop it intentionally before direct USB use. Turn startup hardware connection OFF on a desktop used only as a Remote Client. The unattended host's own configuration and Remote Client startup preferences are separate.</p>
 
+<h2 id="windows-sleep">Reconnect after Windows sleep</h2>
+<p>Leave RayWn2App open when Windows goes to sleep. When Windows wakes, RayWn2App reconnects the local USB WN-2 sessions that were in use, using each meter’s original serial and transport. This works with both D2XX and VCP and does not require the startup connection or general automatic recovery option. If a meter is still unavailable, RayWn2App keeps retrying. Select that meter and press <b>Disconnect</b> to cancel its retries.</p>
+<p>Wait for fresh readings and a healthy link. Reconnect initializes digital outputs OFF. Previous output states, rotor movement and capture requests are cleared. Select <b>Start</b> in the capture viewer to begin a new capture.</p>
+
 <h2 id="automatic-recovery">Automatic recovery</h2>
 <p>Open <b>Device → Settings → Connection</b>, select the WN-2 and check <b>Automatically recover this WN-2 connection</b>. Press OK. After Connect (manual or startup), the application can retry if the device loses power or stops responding.</p>
 <p><a href="images/settings-2.png"><img src="images/settings-2.png" width="680" alt="Recovery is optional and saved separately for each WN-2."></a><br><i>Recovery is optional and saved separately for each WN-2. Select image to enlarge.</i></p>

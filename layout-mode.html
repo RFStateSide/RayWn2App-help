@@ -25,7 +25,13 @@
 <h2 id="7-use-a-finer-grid">7. Split cells with Refine Group Grid</h2>
 <p>Enter <b>Edit Layout</b> with <b>Ctrl+E</b>, then choose <b>Layout → Refine Group Grid…</b> and select the group to preview. For six narrower columns, first set <b>Columns in Group</b> to 3, then select <b>Horizontal</b> in the refinement preview.</p>
 <p>While editing, you can also right-click the group name, such as <b>Channel 1</b>, and choose <b>Refine Group Grid...</b>.</p>
+<h3>Set column widths</h3>
+<p>Under <b>Column widths</b>, enter a percentage for any column. Each width applies across every row in that group. In a three-column group with equal widths, set Column 3 to 40% to give Columns 1 and 2 30% each. An instrument spanning Columns 1 and 2 then uses those two shares and the gap between them.</p>
+<p>The unlocked columns adjust proportionally to keep the total at 100%. Use <b>Lock</b> to keep a width fixed while changing other columns, or <b>Reset to Equal</b> to start over. Preview the result and select <b>OK</b> to apply it. Widths are saved in the layout and can be undone. Existing layouts retain their previous sizing until you apply percentages. Older app versions cannot open layouts saved with percentage widths.</p>
+<p>The group keeps its proportions as you resize the window. If a column would become too narrow for its instruments, the dashboard may stack or scroll. <b>View → Fit Window to Layout</b> takes the group’s required width into account.</p>
+<h3>Split rows or columns</h3>
 <p>In the preview, check <b>Vertical</b> to split rows, <b>Horizontal</b> to split columns, or both. The change applies to the whole group. Click <b>OK</b> to apply it.</p>
+<p>Splitting a percentage-width column divides its share into two equal parts, rounded to 0.01%. You can edit the two new column widths independently.</p>
 <p><a href="images/layout-group-menu.png"><img src="images/layout-group-menu.png" width="260" alt="The Channel 1 heading context menu with Refine Group Grid highlighted."></a><br><i>Right-click the group name in Edit Layout to find Refine Group Grid. Select image to enlarge.</i></p>
 <p><a href="images/layout-refine-preview.png"><img src="images/layout-refine-preview.png" width="680" alt="The preview explains which areas are occupied and how the grid will change."></a><br><i>The preview explains which areas are occupied and how the grid will change. Select image to enlarge.</i></p>
 <p>Refinement keeps each instrument in the same grid area. Solid lines mark subdivisions inside occupied space. Dotted outlines mark available cells. To make room inside an instrument’s current area, reduce its span after refining.</p>

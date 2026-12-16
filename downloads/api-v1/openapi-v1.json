@@ -771,7 +771,7 @@
           },
           "temperature": {
             "type": "object",
-            "description": "Calibrated temperature on an analog input with a configured LM34/LM35 sensor.",
+            "description": "Calibrated temperature on an analog input with a configured NTC, LM34 or LM35 sensor.",
             "required": ["value", "unit"],
             "properties": {
               "value": {

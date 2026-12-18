@@ -139,7 +139,7 @@
     "spoken-readings.html": "e81d98d035ab0581b37292a72e53a7bcbbfa0b2b0833d9f25a99521f946e204f",
     "station-identity.html": "7fe8fde24fd278052caee10938c9d2e556ac129834e542d4a90689476ea91a84",
     "swr-protection.html": "298e9cd8b0643b098ff547aa0153d3c85cf309de424f8a64b91f056ea6eae004",
-    "temperature.html": "e5ad85de5d404d4915987f6ed8c0aa38975dd4e8dc3bdd15cde7bcab930f273d",
+    "temperature.html": "76e6184cff95678d361dbfa0bc9caef686372f5fd4deadbbb1049f411007bf8e",
     "thetis.html": "66ec7344ee857ddf38edb76b4aa3373aca145b5590f38565630ee3337311632f",
     "tones.html": "0749ae41273f7b19a09e9273e3e7a6e412f7c4c4eef8a76dc708d4cc981f1e9b",
     "unattended-station.html": "753e9ff9d74c12da44415d72caf5aa09e9328e333e1bac6573c6175f57611573"
@@ -285,7 +285,7 @@
     "rotators.html": "4a2eb49d32996a57918c5e54e417aa41a5d70589cfbb5ec210c5defb8af77907",
     "scope-units.html": "f94b4d8c795805e745ba6c7a4ae0f0189abb317c9bbd4106044160c2ee382327",
     "scope.html": "0dbbc6837f8ce17e6c9b55492eef58ece83e82c061e48cfff88bf20a23db4728",
-    "search-data.js": "c9fd335cd7c2ce127e26c29deedfd1c34c364cde230544bd3c6c3664f1d8910c",
+    "search-data.js": "aa6b35d10e4c2aa56a3986967cebb7ad7ea7ea77fbb722677ff61b6d104ee048",
     "site.css": "5f1ecc50f9699e7eeaf768187f93af9737558a02355b07baac4a8962298be080",
     "site.js": "fa3a5d2fad47b434652bee4cf85a8f5bab235628d0d4974199275ff2e2489d50",
     "smart-reset.html": "369fe4b2f1f7af1f9f8cde750c3927b0e173a0ce7c6abea782d6d231ab0c8ff9",
@@ -293,7 +293,7 @@
     "spoken-readings.html": "b4073b2aa7ff3fab2deca05d981139cfa3e8a1d25b8fa9de91bd07a5be004e94",
     "station-identity.html": "c194a1aff090e3a66fde403593f1403f9e5fec5879018768e84c49564de0f317",
     "swr-protection.html": "d6ac2d954decc99dd050c243e2587085dc3a328775d952a8b1f8a71bd7877d88",
-    "temperature.html": "e0d7bcaa1a0588046e2dff270dbed04428f72fd65fc46a6319142554908eeaeb",
+    "temperature.html": "18f0042a71104d784e57cdc664fd7014033f63b8401b5ec8607702db2c2c23c2",
     "thetis.html": "90600d834f549cda07dcf541ac2bbbaa429d45b6759bc138a5b69764d64afd02",
     "tones.html": "73842f86f2943c8f37746eda438563666807a0410912d4b4c7af453023cb62aa",
     "unattended-station.html": "08a775b5a797e38beca3f9aaba5838ebc51dec764aae063da84f8ae08548bd85"

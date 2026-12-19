@@ -1,0 +1,41 @@
+{
+  "schema": 1,
+  "product": "RayWn2App",
+  "releases": [
+    {
+      "platform": "windows-x64",
+      "version": "0.1.0-Beta-RC2",
+      "date": "2026-12-17",
+      "releaseId": 38,
+      "notes": "Try the four-channel demo, set up a station with the setup wizards and customize instrument layouts. Includes NTC thermistor support and automatic connection recovery."
+    },
+    {
+      "platform": "linux-x86_64",
+      "version": "0.0.3-Alpha",
+      "date": "2026-11-23",
+      "releaseId": 33,
+      "notes": "Alpha engineering evaluation for Linux x86_64."
+    },
+    {
+      "platform": "pi-bookworm-arm64",
+      "version": "0.0.3-Alpha",
+      "date": "2026-11-23",
+      "releaseId": 34,
+      "notes": "Alpha engineering evaluation for Raspberry Pi OS Bookworm (64-bit)."
+    },
+    {
+      "platform": "pi-trixie-arm64",
+      "version": "0.0.3-Alpha",
+      "date": "2026-11-23",
+      "releaseId": 35,
+      "notes": "Alpha engineering evaluation for Raspberry Pi OS Trixie (64-bit)."
+    },
+    {
+      "platform": "macos-arm64",
+      "version": "0.0.3-Alpha",
+      "date": "2026-11-23",
+      "releaseId": 36,
+      "notes": "Alpha engineering evaluation for macOS on Apple Silicon."
+    }
+  ]
+}
